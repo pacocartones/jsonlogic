@@ -75,8 +75,5 @@ func concat(values, data any) any {
 // toText converts an operand to a string like toJSString does, but null becomes
 // an empty string, like Array.prototype.join does in json-logic-js.
 func toText(value any) string {
-	if value == nil {
-		return ""
-	}
 	return toJSString(value)
 }
