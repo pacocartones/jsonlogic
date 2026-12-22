@@ -333,7 +333,6 @@ func solveVarsBackToJsonLogic(rule, data any) (json.RawMessage, error) {
 func marshalUnescaped(result any) (json.RawMessage, error) {
 	var output bytes.Buffer
 	encoder := json.NewEncoder(&output)
-	encoder.SetEscapeHTML(false)
 	if err := encoder.Encode(result); err != nil {
 		return nil, err
 	}
